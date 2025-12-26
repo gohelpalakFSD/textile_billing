@@ -1,0 +1,111 @@
+.printing-return-entry,
+.printing-return-list {
+  max-width: 1200px;
+}
+
+.pending-info {
+  background: #e7f3ff;
+  padding: 15px;
+  border-radius: 6px;
+  margin: 20px 0;
+}
+
+.pending-info h3 {
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.returned-lots-section {
+  margin: 30px 0;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.returned-lots-section .section-header {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.returned-lots-section h3 {
+  margin: 0;
+  color: #333;
+}
+
+.lot-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+}
+
+.lot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.lot-header h4 {
+  margin: 0;
+  color: #333;
+}
+
+.lot-summary {
+  font-size: 14px;
+  color: #666;
+}
+
+.takas-table {
+  overflow-x: auto;
+}
+
+.takas-table .table {
+  margin-bottom: 0;
+}
+
+.takas-table .table td {
+  padding: 10px;
+}
+
+.takas-table .table tfoot th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.summary-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 6px;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.summary-item label {
+  font-size: 12px;
+  color: #666;
+}
+
+.summary-item strong {
+  font-size: 18px;
+  color: #333;
+}
+
+.table tfoot th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+
